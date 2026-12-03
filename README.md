@@ -10,9 +10,9 @@
 
 <a href="https://github.com/Victor-201">
   <picture>
-    <source media="(prefers-color-scheme: dark)"  srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=16&amp;pause=800&amp;color=CAFF3C&amp;center=true&amp;vCenter=true&amp;width=820&amp;height=32&amp;lines=%24+whoami+%E2%86%92+Fullstack+Developer+%2F+React+%26+Node.js+Engineer;%24+grep+-r+%22stack%22+%E2%86%92+React+%7C+React+Native+%7C+Node.js+%7C+TypeScript;%24+ls+%2Finterests+%E2%86%92+Web+Apps+%7C+Mobile+Apps+%7C+Telemetry+%7C+UI%2FUX;%24+cat+featured-project.txt+%E2%86%92+EV+Charging+Orchestration+Platform" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=16&amp;pause=800&amp;color=1a7f37&amp;center=true&amp;vCenter=true&amp;width=820&amp;height=32&amp;lines=%24+whoami+%E2%86%92+Fullstack+Developer+%2F+React+%26+Node.js+Engineer;%24+grep+-r+%22stack%22+%E2%86%92+React+%7C+React+Native+%7C+Node.js+%7C+TypeScript;%24+ls+%2Finterests+%E2%86%92+Web+Apps+%7C+Mobile+Apps+%7C+Telemetry+%7C+UI%2FUX;%24+cat+featured-project.txt+%E2%86%92+EV+Charging+Orchestration+Platform" />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=16&amp;pause=800&amp;color=CAFF3C&amp;center=true&amp;vCenter=true&amp;width=820&amp;height=32&amp;lines=%24+whoami+%E2%86%92+Fullstack+Developer+%2F+React+%26+Node.js+Engineer;%24+grep+-r+%22stack%22+%E2%86%92+React+%7C+React+Native+%7C+Node.js+%7C+TypeScript;%24+ls+%2Finterests+%E2%86%92+Web+Apps+%7C+Mobile+Apps+%7C+Telemetry+%7C+UI%2FUX;%24+cat+featured-project.txt+%E2%86%92+EV+Charging+Orchestration+Platform" alt="typing-terminal" />
+    <source media="(prefers-color-scheme: dark)"  srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=16&amp;pause=800&amp;color=CAFF3C&amp;center=true&amp;vCenter=true&amp;width=820&amp;height=32&amp;lines=Full-Stack+Developer+%7C+React+%26+NestJS;Backend+focus+%7C+PostgreSQL+%26+RabbitMQ;EV+Charging+%7C+StudyHub+%7C+Victorfolio" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=16&amp;pause=800&amp;color=1a7f37&amp;center=true&amp;vCenter=true&amp;width=820&amp;height=32&amp;lines=Full-Stack+Developer+%7C+React+%26+NestJS;Backend+focus+%7C+PostgreSQL+%26+RabbitMQ;EV+Charging+%7C+StudyHub+%7C+Victorfolio" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=16&amp;pause=800&amp;color=CAFF3C&amp;center=true&amp;vCenter=true&amp;width=820&amp;height=32&amp;lines=Full-Stack+Developer+%7C+React+%26+NestJS;Backend+focus+%7C+PostgreSQL+%26+RabbitMQ;EV+Charging+%7C+StudyHub+%7C+Victorfolio" alt="typing-terminal" />
   </picture>
 </a>
 
@@ -90,19 +90,19 @@
 
 ## `> whoami`
 
-Full-stack developer with experience building web and mobile applications across the stack — from frontend interfaces and UI/UX to backend APIs and database design. Works with React, React Native, Node.js, TypeScript, and relational databases. Comfortable taking ownership of features and collaborating in team environments.
+Full-Stack Developer and Information Technology graduate (2026) with experience leading a four-developer team from client requirements to deployment. Backend-focused on Node.js, NestJS, PostgreSQL, concurrency control, and event-driven systems, with React, Next.js, and TypeScript on the frontend. [View my latest CV](https://victorfolio.pages.dev/assets/cv/Nguyen_Van_Thang.pdf).
 
 ```bash
 $ cat .profile
 
-ROLE        =  Fullstack Developer (Web & Mobile)
-EXP         =  Building end-to-end web & mobile applications
-STACK       =  React  |  React Native  |  Node.js  |  TypeScript
-DATABASES   =  PostgreSQL  |  MySQL  |  Prisma  |  Sequelize
-INFRA       =  Docker  |  Kubernetes  |  RabbitMQ  |  Kong  |  Firebase
-PROJECTS    =  EV Charging Orchestration  |  StudyHub  |  N-Queens
+ROLE        =  Full-Stack Developer
+EXP         =  Freelance since Jan 2025  |  Team lead (4 developers)
+STACK       =  React  |  Next.js  |  Node.js  |  NestJS  |  TypeScript
+DATABASES   =  PostgreSQL  |  MySQL  |  MongoDB  |  Redis
+INFRA       =  Docker  |  GitHub Actions  |  RabbitMQ  |  Kong
+PROJECTS    =  EV Charging Orchestration  |  StudyHub  |  Victorfolio
 LOCATION    =  Ho Chi Minh City, Vietnam
-OPEN_TO     =  Fullstack Engineering  +  Frontend/Backend Roles  +  Mobile Dev
+OPEN_TO     =  Full-Stack  +  Backend Engineering Roles
 ```
 
 ---
@@ -178,13 +178,12 @@ OPEN_TO     =  Fullstack Engineering  +  Frontend/Backend Roles  +  Mobile Dev
 
 ## `> cat core-competencies.json`
 
-| Area | Proficiency | Focus &amp; Tools |
-| :-- | :-- | :-- |
-| **Frontend Development** | `██████████` | React, Redux Toolkit, Tailwind CSS, Vite, responsive UI |
-| **Mobile Development** | `████████░░` | React Native, cross-platform apps, mobile UI/UX |
-| **Backend Services** | `█████████░` | Node.js, Express.js, NestJS, RESTful API design |
-| **Database Systems** | `█████████░` | PostgreSQL (PL/pgSQL), MySQL, Prisma, Sequelize |
-| **System Orchestration** | `████████░░` | Docker, Kubernetes, RabbitMQ (queueing), Kong Gateway |
+| Area | Focus &amp; Tools |
+| :-- | :-- |
+| **Frontend Development** | React, Next.js, Redux Toolkit, Tailwind CSS, responsive UI |
+| **Backend Services** | Node.js, Express.js, NestJS, REST API design, TypeORM |
+| **Database Systems** | PostgreSQL, MySQL, MongoDB, Redis, row-level locking |
+| **System Orchestration** | Docker, GitHub Actions, RabbitMQ, Transactional Outbox, API Gateway |
 
 ---
 
@@ -192,11 +191,11 @@ OPEN_TO     =  Fullstack Engineering  +  Frontend/Backend Roles  +  Mobile Dev
 
 ```json
 {
-  "authentication"   : ["JWT", "Session-based Auth", "OAuth2 flows"],
-  "access_control"  : ["RBAC", "Scoped permissions", "Resource-level guards"],
-  "api_security"    : ["Kong Gateway rate-limiting", "CORS config", "Input validation & sanitization"],
-  "database"        : ["Parameterized queries via Prisma", "PL/pgSQL row-level controls", "Sequelize protections"],
-  "infrastructure"  : ["Docker container isolation", "Kubernetes secrets management", "Firebase security rules"]
+  "authentication" : ["JWT", "OAuth 2.0", "TOTP/MFA"],
+  "access_control" : ["RBAC"],
+  "api_security"   : ["Input validation"],
+  "database"       : ["PostgreSQL SELECT FOR UPDATE", "Overlap checks"],
+  "messaging"      : ["RabbitMQ", "Transactional Outbox", "Idempotent consumers"]
 }
 ```
 
@@ -209,15 +208,15 @@ OPEN_TO     =  Fullstack Engineering  +  Frontend/Backend Roles  +  Mobile Dev
 
 <br/>
 
-Real-time scheduling & orchestration engine for EV charging infrastructure. Includes mobile app, web portal, and kiosk simulation interface. Concurrency-safe booking, priority queueing, session lifecycle management, payment integration, and telemetry ingestion.
+Capstone project: eight NestJS services and 120+ REST endpoints for EV charging reservations, priority queues, session management, and telemetry. Includes React/Next.js interfaces, VNPay payments, and TOTP-based MFA.
 
 | Aspect | Detail |
 | :-- | :-- |
-| **Stack** | Dart/Flutter &middot; React &middot; TypeScript &middot; PostgreSQL &middot; PL/pgSQL |
-| **Scale** | Concurrency-safe booking and real-time telemetry ingestion |
-| **Performance** | Priority queueing &amp; session lifecycle management |
-| **Security** | Scoped access controls, secure payment integration |
-| **Impact** | End-to-end prototype for EV charging scheduling &amp; simulation |
+| **Stack** | NestJS &middot; React/Next.js &middot; TypeScript &middot; PostgreSQL &middot; RabbitMQ |
+| **Concurrency** | PostgreSQL `SELECT FOR UPDATE` and overlap checks in one transaction to prevent double-booking |
+| **Messaging** | Transactional Outbox and idempotent consumers for reliable event processing |
+| **Features** | Priority queueing, telemetry ingestion, VNPay payments, TOTP/MFA |
+| **Scope** | Eight services, 120+ REST endpoints |
 | **Repo** | [`github.com/Victor-201/ev-charging-orchestration-platform`](https://github.com/Victor-201/ev-charging-orchestration-platform) &middot; [**Admin Demo**](https://victor-ev-admin.pages.dev) &middot; [**Kiosk Demo**](https://victor-ev-kiosk.pages.dev) |
 
 </details>
@@ -227,15 +226,15 @@ Real-time scheduling & orchestration engine for EV charging infrastructure. Incl
 
 <br/>
 
-Social learning platform for sharing study materials, creating study groups, real-time chat, and community ratings.
+Academic project: six Express.js microservices for authentication, users, groups, documents, chat, and notifications behind a Kong API Gateway.
 
 | Aspect | Detail |
 | :-- | :-- |
-| **Stack** | Node.js &middot; Express &middot; EJS &middot; PostgreSQL &middot; JavaScript |
-| **Scale** | Real-time messaging and group collaboration tools |
-| **Performance** | Optimized database queries for community ratings &amp; material sharing |
-| **Security** | Secure user authentication and resource access controls |
-| **Impact** | Interactive community learning and material sharing platform |
+| **Stack** | React &middot; Express.js &middot; MySQL &middot; MongoDB &middot; Socket.IO &middot; RabbitMQ |
+| **Architecture** | Six services, Kong API Gateway, Docker Compose |
+| **Security** | OAuth 2.0 with four providers, JWT access/refresh tokens, RBAC |
+| **Messaging** | Socket.IO chat and RabbitMQ notifications with Transactional Outbox |
+| **Impact** | Collaborative learning, document sharing, and real-time communication |
 | **Repo** | [`github.com/Victor-201/studyhub-platform`](https://github.com/Victor-201/studyhub-platform) &middot; [**Live Demo**](https://victor-studyhub.pages.dev) |
 
 </details>
@@ -251,7 +250,7 @@ Customer debt management system designed for tracking, managing, and reporting c
 | :-- | :-- |
 | **Stack** | React &middot; Vite &middot; Tailwind CSS &middot; Cloudflare Pages |
 | **Features** | Ledger entry, client balance summaries, and status filtering |
-| **Repo** | [`github.com/Victor-201/victor-debt`](https://github.com/Victor-201/victor-debt) &middot; [**Live Demo**](https://victor-debt.pages.dev) |
+| **Repo** | [`github.com/Victor-201/customer-debt-management`](https://github.com/Victor-201/customer-debt-management) &middot; [**Live Demo**](https://victor-debt.pages.dev) |
 
 </details>
 
@@ -302,7 +301,7 @@ Personal portfolio website showcasing engineering projects, technical skills, an
 | :-- | :-- |
 | **Stack** | React &middot; Tailwind CSS &middot; Vite &middot; Cloudflare Pages |
 | **Design** | Dark mode UI, CSS transitions, responsive grid, dynamic content rendering |
-| **Repo** | [`github.com/Victor-201/victorfolio`](https://github.com/Victor-201/victorfolio) &middot; [**Live Demo**](https://victorfolio.pages.dev) |
+| **Repo** | [`github.com/Victor-201/victor-201.github.io`](https://github.com/Victor-201/victor-201.github.io) &middot; [**Live Demo**](https://victorfolio.pages.dev) |
 
 </details>
 
@@ -311,12 +310,13 @@ Personal portfolio website showcasing engineering projects, technical skills, an
 ## `> cat experience.log`
 
 ```log
-[2023 → Present]  Freelance Fullstack Developer  ·  ~2 years
+[Jan 2025 → Present]  Freelance Full-Stack Developer
 ──────────────────────────────────────────────────────────
-Mode     : Independent Contractor
-Focus    : Full-stack web & mobile application development
-Stack    : React · React Native · Node.js · TypeScript · PostgreSQL · Docker
-Scope    : End-to-end ownership — architecture, backend, frontend, deployment
+Mode     : Remote / Project-Based
+Product  : chongscam.vn — scam-report lookup and transaction verification
+Team     : Led four developers from requirements through deployment
+Stack    : React · TypeScript · Express.js · PostgreSQL · Docker · GitHub Actions
+Scope    : Client requirements, UI/system design, APIs, delivery coordination
 ```
 
 ---
@@ -326,13 +326,12 @@ Scope    : End-to-end ownership — architecture, backend, frontend, deployment
 ```bash
 $ echo $ACHIEVEMENTS
 
-  ✦  684+  commits pushed across 13+ repositories
-  ✦  4     end-to-end full-stack products delivered independently
-  ✦  Built real-time EV charging telemetry & orchestration platform
-  ✦  Architected concurrency-safe booking engine with priority queueing
-  ✦  Integrated Kong API Gateway + RabbitMQ message broker pipeline
-  ✦  Cross-platform mobile apps shipped with React Native & Flutter
-  ✦  2+    years of consistent independent freelance delivery
+  ✦  Led a four-developer team on a client web platform
+  ✦  Contributed to an eight-service EV charging platform with 120+ endpoints
+  ✦  Implemented transaction-safe booking with PostgreSQL row-level locking
+  ✦  Used RabbitMQ Transactional Outbox and idempotent event consumers
+  ✦  Built OAuth 2.0 and real-time collaboration features for StudyHub
+  ✦  Built a bilingual React/TypeScript portfolio with Socket.IO presence
 ```
 
 ---
@@ -342,11 +341,11 @@ $ echo $ACHIEVEMENTS
 ```bash
 $ git log --oneline /education
 
-2021  init  : Enrolled — Đại học Giao thông Vận tải TP.HCM
+2022  init  : Enrolled — Đại học Giao thông Vận tải TP.HCM
               (Ho Chi Minh City University of Transport)
-      major : Information Technology
-      focus : Software Engineering & Systems Architecture
-      status: Undergraduate · Expected Graduation 2025
+       major : Information Technology
+       focus : Software Engineering & Systems Architecture
+2026  done  : Bachelor of Information Technology · GPA 3.36/4.0 · Good
 ```
 
 ---
@@ -460,21 +459,20 @@ $ git log --oneline /education
 
 ```yaml
 learning:
-  - Advanced cloud architectures & system scaling
-  - Web3 & decentralized technology foundations
+  - Scalable backend architectures and concurrency control
+  - Event-driven systems and reliable messaging
 
 building:
-  - Real-time IoT / telemetry ingestion simulators
-  - Cross-platform Flutter & React Native integrations
+  - Full-stack applications with React, Next.js, and NestJS
+  - Reliable event-driven backend services
 
 exploring:
-  - High-concurrency database optimizations
-  - Edge computing & API gateway performance at scale
+  - PostgreSQL row-level locking and transaction design
+  - RabbitMQ Transactional Outbox and idempotent consumers
 
 open_to:
-  - Fullstack Developer roles (React / Node.js)
-  - Mobile App Development (React Native / Flutter)
-  - High-impact backend engineering teams
+  - Full-Stack Developer roles (React / Node.js)
+  - Backend engineering (NestJS / PostgreSQL)
 ```
 
 ---
